@@ -455,8 +455,4 @@ Inside a container, `localhost` means the container itself, so point `REDIS_URL`
 
 ---
 
-<div align="center">
-
-If this helped you, drop a ⭐ on the repo.
-
 </div>
