@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="frontend/public/logo.png" alt="FresherAI logo" width="10" />
+<img src="frontend/public/logo.png" alt="FresherAI logo" width="5" />
 
 # FresherAI
 
