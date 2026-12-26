@@ -32,12 +32,12 @@ FresherAI is my attempt at answering all three in a single app.
 
 ## What it does
 
-- 📄 **Resume Scorer**: upload a PDF and get an ATS score, strengths, weak spots and missing skills.
-- 🛠️ **Resume Builder**: fill in your details, preview an ATS-style template and save it as PDF.
-- 🎤 **Mock Interview**: HR or technical, 6 timed questions, voice input and a code editor.
-- 📊 **Feedback Report**: per-answer scores plus an overall summary.
-- 🗺️ **Roadmap Generator**: a module-wise plan for your target role and package, with articles and YouTube videos.
-- 🪙 **Interview Coins**: 150 free on signup, more through Razorpay.
+-  **Resume Scorer**: upload a PDF and get an ATS score, strengths, weak spots and missing skills.
+-  **Resume Builder**: fill in your details, preview an ATS-style template and save it as PDF.
+-  **Mock Interview**: HR or technical, 6 timed questions, voice input and a code editor.
+-  **Feedback Report**: per-answer scores plus an overall summary.
+-  **Roadmap Generator**: a module-wise plan for your target role and package, with articles and YouTube videos.
+-  **Interview Coins**: 150 free on signup, more through Razorpay.
 
 ## Tech stack
 
