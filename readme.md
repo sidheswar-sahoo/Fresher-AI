@@ -6,6 +6,23 @@
 
 **Resume check, mock interview and learning roadmap, all in one place for freshers.**
 
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
 </div>
 
 ---
@@ -32,12 +49,12 @@ FresherAI is my attempt at answering all three in a single app.
 
 ## What it does
 
--  **Resume Scorer**: upload a PDF and get an ATS score, strengths, weak spots and missing skills.
--  **Resume Builder**: fill in your details, preview an ATS-style template and save it as PDF.
--  **Mock Interview**: HR or technical, 6 timed questions, voice input and a code editor.
--  **Feedback Report**: per-answer scores plus an overall summary.
--  **Roadmap Generator**: a module-wise plan for your target role and package, with articles and YouTube videos.
--  **Interview Coins**: 150 free on signup, more through Razorpay.
+- 📄 **Resume Scorer**: upload a PDF and get an ATS score, strengths, weak spots and missing skills.
+- 🛠️ **Resume Builder**: fill in your details, preview an ATS-style template and save it as PDF.
+- 🎤 **Mock Interview**: HR or technical, 6 timed questions, voice input and a code editor.
+- 📊 **Feedback Report**: per-answer scores plus an overall summary.
+- 🗺️ **Roadmap Generator**: a module-wise plan for your target role and package, with articles and YouTube videos.
+- 🪙 **Interview Coins**: 150 free on signup, more through Razorpay.
 
 ## Tech stack
 
