@@ -451,7 +451,6 @@ Inside a container, `localhost` means the container itself, so point `REDIS_URL`
 - [ ] `docker-compose` to start everything with one command
 - [ ] Tests
 - [ ] Better error handling
-- [ ] Deployment
 
 ---
 
