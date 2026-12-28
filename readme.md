@@ -125,7 +125,7 @@ Give a target role and package.The first agent plans 8 to 15 modules with durati
 ## Architecture
 The browser only talks to the gateway.The gateway checks the session and forwards the request to the right service.
 
-![FresherAI Microservices Architecture](docs/images/architecture.webp)
+![FresherAI Microservices Architecture](docs/images/architecture.webp.jpeg)
 
 ## Workflows
 
