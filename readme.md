@@ -86,9 +86,9 @@ flowchart LR
 ### Resume Scorer
 Upload a PDF (up to 20 MB).The text is extracted and sent to the LLM,which returns:
 
-->an ATS score out of 100 and a suggested job role
-->skills,projects,education and experience
-->strengths,weaknesses,missing skills and recommendations
+-> an ATS score out of 100 and a suggested job role
+-> skills,projects,education and experience
+-> strengths,weaknesses,missing skills and recommendations
 
 The result is saved per user,so it can be reused for interviews and roadmaps without explaining yourself again.A new upload replaces the old analysis.
 
