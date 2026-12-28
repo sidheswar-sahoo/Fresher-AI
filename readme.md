@@ -125,20 +125,7 @@ Give a target role and package.The first agent plans 8 to 15 modules with durati
 ## Architecture
 The browser only talks to the gateway.The gateway checks the session and forwards the request to the right service.
 
-```mermaid
-flowchart LR
-    U["React app"] --> G["API Gateway :8000"]
-    G --> A["Auth :8001"]
-    G --> R["Resume :8002"]
-    G --> I["Interview :8003"]
-    G --> M["Roadmap :8004"]
-    G --> B["Billing :8005"]
-    G <--> RD[("Redis")]
-    A & R & I & M & B --> DB[("MongoDB")]
-    R & I & M --> LLM["Groq LLM"]
-    M --> YT["YouTube API"]
-    B --> RZ["Razorpay"]
-```
+![FresherAI Microservices Architecture](docs/images/architecture.webp)
 
 ## Workflows
 
