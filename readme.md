@@ -48,7 +48,6 @@ As a fresher,the same questions keep coming back: Is my resume good enough?,Can 
 FresherAI is my attempt at answering all three in a single app.
 
 ## What it does
-
 -  **Resume Scorer**: upload a PDF and get an ATS score,strengths,weak spots and missing skills.
 -  **Resume Builder**: fill in your details,preview an ATS-style template and save it as PDF.
 -  **Mock Interview**: HR or technical,6 timed questions,voice input and a code editor.
@@ -85,7 +84,6 @@ flowchart LR
 
 ### Resume Scorer
 Upload a PDF (up to 20 MB).The text is extracted and sent to the LLM,which returns:
-
 - an ATS score out of 100 and a suggested job role
 - skills,projects,education and experience
 - strengths,weaknesses,missing skills and recommendations
@@ -125,7 +123,6 @@ Give a target role and package.The first agent plans 8 to 15 modules with durati
 ---
 
 ## Architecture
-
 The browser only talks to the gateway.The gateway checks the session and forwards the request to the right service.
 
 ```mermaid
