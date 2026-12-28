@@ -98,7 +98,7 @@ Choose **HR** or **Technical**,type the role,and optionally let the questions be
 - 6 questions per interview,each with its own timer
 - an on-screen interviewer that reads the question aloud
 - answer by typing or speaking;coding questions open a Monaco editor
-- `Ctrl + Enter` submits the answer
+- Ctrl + Enter submits the answer
 
 Every answer is scored on these:
 
@@ -109,7 +109,7 @@ Every answer is scored on these:
 At the end you get an overall score,summary,strengths,weaknesses and recommendations.The dashboard averages these separately for HR and technical rounds.
 
 ### Roadmap Generator
-Give a target role and package. The first agent plans 8 to 15 modules with duration and difficulty,skipping what your resume already shows you know well. The second agent adds an article link and a YouTube video to each module. Old roadmaps stay saved.
+Give a target role and package.The first agent plans 8 to 15 modules with duration and difficulty,skipping what your resume already shows you know well.The second agent adds an article link and a YouTube video to each module.Old roadmaps stay saved.
 
 ### Interview Coins
 
@@ -198,7 +198,7 @@ flowchart TD
     SM --> RP["Final report"]
 ```
 
-Inside the interview service, LangGraph routes each call by its `action`:
+Inside the interview service,LangGraph routes each call by its action:
 
 ```mermaid
 flowchart LR
@@ -238,7 +238,7 @@ sequenceDiagram
     F->>A: Add 300 coins
 ```
 
-### 7. One interview answer, end to end
+### 7. One interview answer,end to end
 
 ```mermaid
 sequenceDiagram
@@ -341,7 +341,7 @@ erDiagram
 
 ## API reference
 
-All routes go through the gateway. Everything except `/api/auth/*` passes the gateway session check.
+All routes go through the gateway.Everything except `/api/auth/*`passes the gateway session check.
 
 | Method | Route | Purpose |
 |---|---|---|
@@ -406,7 +406,7 @@ cd frontend && npm install && npm run dev
 
 ### Environment variables
 
-Create a `.env` file inside each folder.
+Create a ".env" file inside each folder.
 
 | Folder | Variables |
 |---|---|
@@ -424,7 +424,7 @@ For Firebase Admin, download your service account key and save it as `backend/se
 
 ## Docker
 
-Each backend service has its own Dockerfile. Build from inside `backend/`, because every image also needs `shared/`.
+Each backend service has its own Docker file . Build from inside "backend/", because every image also needs "shared/".
 
 ```bash
 cd backend
@@ -433,7 +433,7 @@ docker build -f services/auth/Dockerfile -t fresherai-auth .
 # same pattern for resume, interview, roadmap and billing
 ```
 
-Inside a container, `localhost` means the container itself, so point `REDIS_URL` and the service URLs to reachable hosts. The auth image includes your service account key, so don't push it to a public registry.
+Inside a container, "localhost" means the container itself,so point "REDIS_URL" and the service URLs to reachable hosts.The auth image includes your service account key,so don't push it to a public registry.
 
 ## Troubleshooting
 
@@ -448,7 +448,7 @@ Inside a container, `localhost` means the container itself, so point `REDIS_URL`
 
 ## What's next
 
-- [ ] `docker-compose` to start everything with one command
+- [ ] docker-compose to start everything with one command
 - [ ] Tests
 - [ ] Better error handling
 
