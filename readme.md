@@ -4,7 +4,7 @@
 
 # FresherAI
 
-**Resume check, mock interview and learning roadmap, all in one place for freshers.**
+**Resume check,mock interview and learning roadmap: all in one place for the freshers.**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -44,17 +44,17 @@
 
 ## What this project is all about 
 
-As a fresher, the same questions keep coming back: *Is my resume good enough? Can I actually get through an interview? What should I learn next?*
+As a fresher,the same questions keep coming back: Is my resume good enough?,Can I actually get through an interview? ,What should I learn next?
 FresherAI is my attempt at answering all three in a single app.
 
 ## What it does
 
--  **Resume Scorer**: upload a PDF and get an ATS score, strengths, weak spots and missing skills.
--  **Resume Builder**: fill in your details, preview an ATS-style template and save it as PDF.
--  **Mock Interview**: HR or technical, 6 timed questions, voice input and a code editor.
--  **Feedback Report**: per-answer scores plus an overall summary.
--  **Roadmap Generator**: a module-wise plan for your target role and package, with articles and YouTube videos.
--  **Interview Coins**: 150 free on signup, more through Razorpay.
+-  **Resume Scorer**: upload a PDF and get an ATS score,strengths,weak spots and missing skills.
+-  **Resume Builder**: fill in your details,preview an ATS-style template and save it as PDF.
+-  **Mock Interview**: HR or technical,6 timed questions,voice input and a code editor.
+-  **Feedback Report**: per-answer scores plus an overall  summary.
+-  **Roadmap Generator**: a module-wise plan for your target role and package,with articles and YouTube videos.
+-  **Interview Coins**: 150 free on signup,more through Razorpay.
 
 ## Tech stack
 
@@ -84,20 +84,20 @@ flowchart LR
 ```
 
 ### Resume Scorer
-Upload a PDF (up to 20 MB). The text is extracted and sent to the LLM, which returns:
+Upload a PDF (up to 20 MB).The text is extracted and sent to the LLM,which returns:
 
 - an ATS score out of 100 and a suggested job role
-- skills, projects, education and experience
-- strengths, weaknesses, missing skills and recommendations
+- skills,projects,education and experience
+- strengths,weaknesses,missing skills and recommendations
 
-The result is saved per user, so it can be reused for interviews and roadmaps without explaining yourself again. A new upload replaces the old analysis.
+The result is saved per user,so it can be reused for interviews and roadmaps without explaining yourself again.A new upload replaces the old analysis.
 
 ### Mock Interview
-Choose **HR** or **Technical**, type the role, and optionally let the questions be based on your resume.
+Choose **HR** or **Technical**,type the role,and optionally let the questions be based on your resume.
 
-- 6 questions per interview, each with its own timer
+- 6 questions per interview,each with its own timer
 - an on-screen interviewer that reads the question aloud
-- answer by typing or speaking; coding questions open a Monaco editor
+- answer by typing or speaking;coding questions open a Monaco editor
 - `Ctrl + Enter` submits the answer
 
 Every answer is scored on these:
@@ -106,10 +106,10 @@ Every answer is scored on these:
 |---|---|---|---|
 | **Efficiency** | **Communication** | **Problem solving** | **Creativity** |
 
-At the end you get an overall score, summary, strengths, weaknesses and recommendations. The dashboard averages these separately for HR and technical rounds.
+At the end you get an overall score,summary,strengths,weaknesses and recommendations.The dashboard averages these separately for HR and technical rounds.
 
 ### Roadmap Generator
-Give a target role and package. The first agent plans 8 to 15 modules with duration and difficulty, skipping what your resume already shows you know well. The second agent adds an article link and a YouTube video to each module. Old roadmaps stay saved.
+Give a target role and package. The first agent plans 8 to 15 modules with duration and difficulty,skipping what your resume already shows you know well. The second agent adds an article link and a YouTube video to each module. Old roadmaps stay saved.
 
 ### Interview Coins
 
@@ -126,7 +126,7 @@ Give a target role and package. The first agent plans 8 to 15 modules with durat
 
 ## Architecture
 
-The browser only talks to the gateway. The gateway checks the session and forwards the request to the right service.
+The browser only talks to the gateway.The gateway checks the session and forwards the request to the right service.
 
 ```mermaid
 flowchart LR
