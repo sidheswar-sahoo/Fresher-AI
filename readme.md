@@ -29,7 +29,7 @@
 
 ## Contents
 
-- [Why I built this](#why-i-built-this)
+- [What this project is all about ](#What-this-project-is-all-about )
 - [What it does](#what-it-does)
 - [Features in detail](#features-in-detail)
 - [Architecture](#architecture)
